@@ -1,2 +1,2 @@
-# madhav-sales-dashboard
+# ecommerce-sales-dashboard
 power bi dashboard
